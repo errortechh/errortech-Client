@@ -1,0 +1,8 @@
+{
+    "name": "Engine B: (errortechunlocker method)",
+    "description": "vcruntime proxy + isTrial patch",
+    "files": [
+        {"src": "vcruntime140_1.dll",      "dst": "", "backup": true},
+        {"src": "errortechunlocker.dll",    "dst": "", "backup": false}
+    ]
+}

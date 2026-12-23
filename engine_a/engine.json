@@ -1,0 +1,10 @@
+{
+    "name": "Engine A: (errortechh method)",
+    "description": "winmm proxy + XStore API hooks",
+    "files": [
+        {"src": "winmm.dll",         "dst": "", "backup": true},
+        {"src": "errortechh64.dll",   "dst": "", "backup": false},
+        {"src": "errortechh.ini",     "dst": "", "backup": false},
+        {"src": "dlllist.txt",        "dst": "", "backup": false}
+    ]
+}
